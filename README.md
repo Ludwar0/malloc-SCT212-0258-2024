@@ -1,7 +1,7 @@
 # Custom Heap Allocator
 
 **Student:** Emmanuel Ludwaro  
-**Registration number:** SCT212-0268/2024  
+**Registration number:** SCT212-0258/2024  
 **Unit:** ICS 2305 – Systems Programming
 
 ## Build and run
